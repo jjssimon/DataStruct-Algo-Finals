@@ -5,11 +5,11 @@ List of Contributors:
 1. Reige Payad
 
 Functions:
-1. addMovie
-2. playMovie
-3. viewNextMovie
-4. checkIfEmpty
-5. Exit
+- [x] addMovie
+- [x] playMovie
+- [x] viewNextMovie
+- [x] checkIfEmpty
+- [x] Exit
 
 To add:
 1. searchMovie
